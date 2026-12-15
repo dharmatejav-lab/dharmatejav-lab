@@ -1,12 +1,14 @@
 # Hi, I'm Dharma 👋
 
-**Founder of [0450GARAGE](https://www.instagram.com/0450garage/) and [Dharma Labs](https://dharmalabs.in) · Ex-Verizon SDE II · Building AI agents in public · Bengaluru, India**
+**Founder of [Dharma Labs](https://dharmalabs.in) and [0450GARAGE](https://www.instagram.com/0450garage/) · Ex-Verizon SDE II · Building guardrailed AI in public · Bengaluru, India**
 
 > *The job ended. The journey didn't.*
 
-I spent 3+ years at Verizon building backend systems (Java, Spring Boot, REST APIs, microservices) and grew from intern to SDE II. When that chapter ended in December 2025, I started building my own: AI agents, automation and an automotive restoration brand, all shared in public as I go.
+I spent nearly 4 years at Verizon building backend systems (Java 17, Spring Boot, microservices, Kubernetes, PostgreSQL) and grew from intern to Engineer II. Now I run two solo businesses and build in public: websites, AI assistants and automations for small businesses at Dharma Labs, and a pre-launch classic car and bike restoration brand, 0450GARAGE.
 
-🎯 **Open to Engineering Manager and Forward Deployed Engineer (FDE) roles.** Most of my career has been Java backend work, owning production systems end to end. Now I'm going deep on AI, building agents and tools that solve real business problems. [Let's talk](#-get-in-touch).
+My working rule, for my own agents and for clients: **draft, don't send.** AI prepares the work, a human approves the last click, and nothing invents a fact, a price or availability.
+
+🎯 **Open to Senior Java, Senior AI / GenAI and Forward Deployed Engineer roles** — remote, Bengaluru or Hyderabad, or abroad with visa sponsorship. Immediate joiner. [Let's talk](#-get-in-touch).
 
 ---
 
@@ -14,12 +16,20 @@ I spent 3+ years at Verizon building backend systems (Java, Spring Boot, REST AP
 
 | Project | What it is | Status |
 |---|---|---|
-| **[Restoration Advisor](https://day-0-restoration-advisor.vercel.app/)** | An AI advisor that turns a vague vehicle restoration request into an inspection-ready brief: parts, costs and timelines. [Code](https://github.com/dharmatejav-lab/0450garage-ai-challenge) | 🟢 Live |
-| **[Dharma Labs + TEJ](https://dharmalabs.in)** | My build log, with TEJ, an AI agent on Claude that answers questions about my work, with guardrails against made-up facts and prompt injection | 🟢 Live |
-| **Six agents with a stop line** | 3 Claude agents (networking drafter, networking sender, Drive organiser) and 3 n8n agents (research, lead scoring, enquiry logging). Each has a goal, tools and one thing it will never do | 🟢 Shipped |
-| **0450 Enquiry Desk** | An n8n workflow that sorts Gmail into 5 buckets, labels leads and drafts first replies for review. Nothing is sent automatically | 🟡 In progress |
-| **LinkedIn RAG app** | A fully local app (Streamlit, ChromaDB, MiniLM, Qwen3 on Ollama) that drafts posts in my voice from my own notes | 🟡 In progress |
-| **[0450GARAGE site](https://github.com/dharmatejav-lab/0450garage-restoration)** | Web presence for my vehicle restoration and spare-parts brand | 🟡 In progress |
+| **[Dharma Labs](https://dharmalabs.in)** | Client-first site for my practice: websites, guardrailed AI assistants, inbox automations and online stores for small businesses, plus a 41-entry building archive | 🟢 Live |
+| **[ChefCart](https://chefcart-sable.vercel.app)** | Kitchen-appliances store built for Masai AI Residency Evaluation 1: 31 appliances across 6 types, compare up to 3, per-user cart, fake-payment checkout, Warranty Vault with end date per item, server-checked admin. [Code](https://github.com/dharmatejav-lab/chefcart) | 🟢 Live |
+| **[Restoration Advisor](https://day-0-restoration-advisor.vercel.app/)** | AI advisor that turns a vague vehicle restoration request into an inspection-ready brief: parts, costs and timelines. [Code](https://github.com/dharmatejav-lab/0450garage-ai-challenge) | 🟢 Live |
+| **Chief of staff with stop lines** | My daily AI setup: morning brief ranked investors → customers → dealers → jobs → calendar, draft-only LinkedIn posts, and approval gates before anything is sent, submitted or published | 🟢 Running daily |
+| **Six agents with a stop line** | 3 Claude agents and 3 n8n agents. Each has a goal, tools and one thing it will never do | 🟢 Shipped |
+| **[0450GARAGE site](https://github.com/dharmatejav-lab/0450garage-restoration)** | Web presence for my classic car and bike restoration and spare-parts brand (pre-launch, investor-seeking) | 🟡 In progress |
+
+---
+
+## 🌱 Currently learning
+
+- **Masai AI Residency** — structured AI-assisted development: PRD first, spec-driven builds, evaluation by demo and defence
+- **Outskill AI Orchestrator** — context engineering, skills, connectors and plugins
+- **GrowthSchool** — 7-Day AI Challenge community
 
 ---
 
@@ -38,9 +48,10 @@ I spent 3+ years at Verizon building backend systems (Java, Spring Boot, REST AP
 
 ## 🧰 Tech stack
 
-**Backend:** Java (8, 17) · Spring Boot · REST APIs · Microservices · SQL · PostgreSQL
-**AI & automation:** Claude · AI agents · RAG · n8n · Ollama · ChromaDB · Streamlit · Python
-**Tools & cloud:** Git/GitHub · Jenkins · Grafana · Postman · Jira · AWS (EC2) · Vercel
+**Backend:** Java (8, 17) · Spring Boot · REST APIs · Microservices · Kubernetes · PostgreSQL · SQL
+**Frontend:** TypeScript · Next.js · Tailwind CSS
+**AI & automation:** Claude · Claude Code · AI agents · RAG · n8n · MongoDB · Python (comfortable) · Ollama · ChromaDB · Streamlit
+**Tools & cloud:** Git/GitHub · Vercel · Jenkins · Grafana · Postman · Jira · AWS (EC2)
 
 ---
 
@@ -50,6 +61,5 @@ I spent 3+ years at Verizon building backend systems (Java, Spring Boot, REST AP
 - 🌐 Website: [Dharma Labs](https://dharmalabs.in)
 - ✉️ Email: [dharmalabs.contact@gmail.com](mailto:dharmalabs.contact@gmail.com)
 - 📸 Instagram: [@dharma_vinnakota](https://www.instagram.com/dharma_vinnakota/) · [@0450garage](https://www.instagram.com/0450garage/)
-- 👻 Snapchat: [dtej_44](https://www.snapchat.com/add/dtej_44)
 
 *Build. Learn. Experiment. Repeat.*
