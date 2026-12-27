@@ -63,3 +63,12 @@ My working rule, for my own agents and for clients: **draft, don't send.** AI pr
 - 📸 Instagram: [@dharma_vinnakota](https://www.instagram.com/dharma_vinnakota/) · [@0450garage](https://www.instagram.com/0450garage/)
 
 *Build. Learn. Experiment. Repeat.*
+
+---
+
+## 🚀 Latest builds
+
+- **[Proposal Generator](https://proposal-generator-psi-two.vercel.app/)** — Paste a messy enquiry, check the extracted facts, and get a proposal that quotes only from your own rate card. ([Code](https://github.com/dharmatejav-lab/proposal-generator))
+- **[Dharma Labs](https://dharmalabs.in)** — Websites, guardrailed AI assistants and automations for small businesses.
+- **[ChefCart](https://chefcart-sable.vercel.app)** — Kitchen-appliance store to compare specs and warranty, not just price. ([Code](https://github.com/dharmatejav-lab/chefcart))
+- **[Bengaluru Bike Runner](https://github.com/dharmatejav-lab/bengaluru-bike-runner)** — Endless bike runner on real Bengaluru roads: Mappls immersive 3D + Three.js. Local prototype, not deployed.
