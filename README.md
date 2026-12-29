@@ -4,7 +4,7 @@
 
 > *The job ended. The journey didn't.*
 
-I spent nearly 4 years at Verizon building backend systems (Java 17, Spring Boot, microservices, Kubernetes, PostgreSQL) and grew from intern to Engineer II. Now I run two solo businesses and build in public: websites, AI assistants and automations for small businesses at Dharma Labs, and a pre-launch classic car and bike restoration brand, 0450GARAGE.
+I spent nearly 4 years at Verizon building backend systems (Java 17, Spring Boot, microservices, Kubernetes, PostgreSQL) and grew from intern to SDE II. Now I run two solo businesses and build in public: websites, AI assistants and automations for small businesses at Dharma Labs, and a pre-launch classic car and bike restoration brand, 0450GARAGE.
 
 My working rule, for my own agents and for clients: **draft, don't send.** AI prepares the work, a human approves the last click, and nothing invents a fact, a price or availability.
 
@@ -12,16 +12,20 @@ My working rule, for my own agents and for clients: **draft, don't send.** AI pr
 
 ---
 
-## 🛠️ What I'm building
+## 🛠️ Featured work
+
+Newest first.
 
 | Project | What it is | Status |
 |---|---|---|
+| **[Proposal Generator](https://proposal-generator-psi-two.vercel.app/)** | Paste a messy enquiry, check the extracted facts, ask the lead what is missing, and get a proposal priced only from your own rate card. It flags anything it can't back up, and nothing is sent to anyone. [Code](https://github.com/dharmatejav-lab/proposal-generator) | 🟢 Live |
 | **[Dharma Labs](https://dharmalabs.in)** | Client-first site for my practice: websites, guardrailed AI assistants, inbox automations and online stores for small businesses, plus a 41-entry building archive | 🟢 Live |
-| **[ChefCart](https://chefcart-sable.vercel.app)** | Kitchen-appliances store built for Masai AI Residency Evaluation 1: 31 appliances across 6 types, compare up to 3, per-user cart, fake-payment checkout, Warranty Vault with end date per item, server-checked admin. [Code](https://github.com/dharmatejav-lab/chefcart) | 🟢 Live |
+| **[Bengaluru Bike Runner](https://github.com/dharmatejav-lab/bengaluru-bike-runner)** | Endless bike runner on real Bengaluru roads: Mappls immersive 3D + Three.js | 🧪 Local prototype |
+| **[ChefCart](https://chefcart-sable.vercel.app)** | Kitchen-appliance store to compare specs and warranty, not just price. Built for Masai AI Residency Evaluation 1: 31 appliances across 6 types, compare up to 3, per-user cart, fake-payment checkout, Warranty Vault with end date per item, server-checked admin. [Code](https://github.com/dharmatejav-lab/chefcart) | 🟢 Live |
 | **[Restoration Advisor](https://day-0-restoration-advisor.vercel.app/)** | AI advisor that turns a vague vehicle restoration request into an inspection-ready brief: parts, costs and timelines. [Code](https://github.com/dharmatejav-lab/0450garage-ai-challenge) | 🟢 Live |
+| **[0450GARAGE site](https://github.com/dharmatejav-lab/0450garage-restoration)** | Web presence for my classic car and bike restoration and spare-parts brand (pre-launch, investor-seeking) | 🟡 In progress |
 | **Chief of staff with stop lines** | My daily AI setup: morning brief ranked investors → customers → dealers → jobs → calendar, draft-only LinkedIn posts, and approval gates before anything is sent, submitted or published | 🟢 Running daily |
 | **Six agents with a stop line** | 3 Claude agents and 3 n8n agents. Each has a goal, tools and one thing it will never do | 🟢 Shipped |
-| **[0450GARAGE site](https://github.com/dharmatejav-lab/0450garage-restoration)** | Web presence for my classic car and bike restoration and spare-parts brand (pre-launch, investor-seeking) | 🟡 In progress |
 
 ---
 
@@ -36,8 +40,8 @@ My working rule, for my own agents and for clients: **draft, don't send.** AI pr
 ## 💼 Experience
 
 **Verizon** · Bengaluru · *Feb 2022 to Dec 2025*
-- **Software Engineer II** (Dec 2023 to Dec 2025): owned enterprise customer workflow changes from requirements to production deployment and monitoring. Built Spring Boot microservices and REST APIs, led Spring framework upgrades, optimised SQL workflows and handled release validation.
-- **Software Engineer I** (Jul 2022 to Dec 2023): Spring Boot services, API testing, production debugging and deployment verification.
+- **SDE II** (Dec 2023 to Dec 2025): owned enterprise customer workflow changes from requirements to production deployment and monitoring. Built Spring Boot microservices and REST APIs, led Spring framework upgrades, optimised SQL workflows and handled release validation.
+- **SDE I** (Jul 2022 to Dec 2023): Spring Boot services, API testing, production debugging and deployment verification.
 - **Software Developer Intern** (Feb 2022 to Jul 2022)
 
 🏆 Recognised for owning survey delivery workflows end to end and improving delivery reliability across wireless and wireline programs.
@@ -64,11 +68,3 @@ My working rule, for my own agents and for clients: **draft, don't send.** AI pr
 
 *Build. Learn. Experiment. Repeat.*
 
----
-
-## 🚀 Latest builds
-
-- **[Proposal Generator](https://proposal-generator-psi-two.vercel.app/)** — Paste a messy enquiry, check the extracted facts, and get a proposal that quotes only from your own rate card. ([Code](https://github.com/dharmatejav-lab/proposal-generator))
-- **[Dharma Labs](https://dharmalabs.in)** — Websites, guardrailed AI assistants and automations for small businesses.
-- **[ChefCart](https://chefcart-sable.vercel.app)** — Kitchen-appliance store to compare specs and warranty, not just price. ([Code](https://github.com/dharmatejav-lab/chefcart))
-- **[Bengaluru Bike Runner](https://github.com/dharmatejav-lab/bengaluru-bike-runner)** — Endless bike runner on real Bengaluru roads: Mappls immersive 3D + Three.js. Local prototype, not deployed.
