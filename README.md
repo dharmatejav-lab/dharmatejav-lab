@@ -53,10 +53,10 @@ Newest first.
 
 ## 🧰 Tech stack
 
-**Backend:** Java (8, 17) · Spring Boot · REST APIs · Microservices · Kubernetes · PostgreSQL · SQL
-**Frontend:** TypeScript · Next.js · Tailwind CSS
-**AI & automation:** Claude · Claude Code · AI agents · RAG · n8n · MongoDB · Python (comfortable) · Ollama · ChromaDB · Streamlit
-**Tools & cloud:** Git/GitHub · Vercel · Jenkins · Grafana · Postman · Jira · AWS (EC2)
+- **Backend:** Java (8, 17) · Spring Boot · REST APIs · Microservices · PostgreSQL · SQL · Flyway · MongoDB
+- **Frontend:** TypeScript · Next.js · Tailwind CSS
+- **AI & automation:** Claude · Claude Code · AI agents · RAG · n8n · Python (comfortable) · Ollama · ChromaDB · Streamlit
+- **Tools & cloud:** Docker · Kubernetes · GitHub Actions · Git/GitHub · Jenkins · AWS (EC2) · Vercel · Grafana · Postman · Jira
 
 ---
 
