@@ -18,6 +18,7 @@ Newest first.
 
 | Project | What it is | Status |
 |---|---|---|
+| **[enquiry-api](https://github.com/dharmatejav-lab/enquiry-api)** | Java 17 and Spring Boot API that takes in small-business enquiries, scores each one with fixed rules and saves draft replies for a person to review. Nothing is sent. PostgreSQL, Flyway, Docker Compose and GitHub Actions, with unit and controller tests. [Code](https://github.com/dharmatejav-lab/enquiry-api) | 🟡 v1 built, not deployed |
 | **[Proposal Generator](https://proposal-generator-psi-two.vercel.app/)** | Paste a messy enquiry, check the extracted facts, ask the lead what is missing, and get a proposal priced only from your own rate card. It flags anything it can't back up, and nothing is sent to anyone. [Code](https://github.com/dharmatejav-lab/proposal-generator) | 🟢 Live |
 | **[Dharma Labs](https://dharmalabs.in)** | Client-first site for my practice: websites, guardrailed AI assistants, inbox automations and online stores for small businesses, plus a 41-entry building archive | 🟢 Live |
 | **[Bengaluru Bike Runner](https://github.com/dharmatejav-lab/bengaluru-bike-runner)** | Endless bike runner on real Bengaluru roads: Mappls immersive 3D + Three.js | 🧪 Local prototype |
